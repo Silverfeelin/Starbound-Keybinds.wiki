@@ -1,3 +1,5 @@
+> Documentation written for Keybinds version: [v1.3.4](https://github.com/Silverfeelin/Starbound-Keybinds/releases)
+
 The `Bind.create` function returns a bind object, that you can manipulate with the functions described below.
 ```lua
 -- Create a bind
