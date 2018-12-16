@@ -1,3 +1,5 @@
+> Documentation written for Keybinds version: [v1.3.4](https://github.com/Silverfeelin/Starbound-Keybinds/releases)
+
 ## Boolean
 
 `true` or `false`. `true` may be omitted as it is the default value.
