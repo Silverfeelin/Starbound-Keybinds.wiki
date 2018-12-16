@@ -8,7 +8,7 @@
 
 To create a keybind, use the below function anywhere in your script. You'll most likely want to do this in the `init` function.  
 
-> Bind.create([syntax](#syntax), [func](#function), [[repeatable]](#repeatable-optional), [[disabled]](#disabled-optional))
+> local [bind](https://github.com/Silverfeelin/Starbound-Keybinds/wiki/Bind-Object) = Bind.create([syntax](#syntax), [func](#function), [[repeatable]](#repeatable-optional), [[disabled]](#disabled-optional))
 
 #### `syntax`
 Default syntax for one option: `key=value`.
@@ -43,11 +43,3 @@ This value indicates whether the keybind should activate only once (`false`), or
 
 #### `disabled` (optional)
 If `true`, the created bind can not activate until `bind:rebind()` is called.
-
-### Return value
-Reference to the bind, which can be used to manipulate the bind.
-See [Bind Object](#bind-object).
-
-```lua
-local bind = Bind.create("specialOne", myFunction)
-```
