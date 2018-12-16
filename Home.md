@@ -8,6 +8,8 @@ Keybinds is a library that targets simplifying the binding of input to functions
 Write:
 
 ```lua
+require "/scripts/keybinds.lua"
+
 function init()
   Bind.create("up down specialOne", toggleNoclip)
   Bind.create("up=false down=false specialOne", toggleSit)
