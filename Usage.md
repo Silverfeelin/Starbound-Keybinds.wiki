@@ -8,7 +8,7 @@
 
 To create a keybind, use the below function anywhere in your script. You'll most likely want to do this in the `init` function.  
 
-> Bind.create([syntax](#syntax), [func](#function), [[repeatable]](#repeatable), [[disabled]](#disabled))
+> Bind.create([syntax](#syntax), [func](#function), [[repeatable]](#repeatable-optional), [[disabled]](#disabled-optional))
 
 #### `syntax`
 Default syntax for one option: `key=value`.
