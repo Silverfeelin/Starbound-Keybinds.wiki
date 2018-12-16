@@ -1,7 +1,3 @@
-* [[Home]]
-
----
-
 * [[Installation]]
 * [[Usage]]
 * [[Options]]
