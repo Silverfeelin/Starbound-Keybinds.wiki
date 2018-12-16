@@ -1,3 +1,5 @@
+> Documentation written for Keybinds version: [v1.3.4](https://github.com/Silverfeelin/Starbound-Keybinds/releases)
+
 **Steps**
 
 1. At the top of your script, require the `keybinds.lua` script.
