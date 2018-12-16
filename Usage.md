@@ -8,9 +8,15 @@
 
 To create a keybind, use the below function anywhere in your script. You'll most likely want to do this in the `init` function.  
 
-> local [bind](https://github.com/Silverfeelin/Starbound-Keybinds/wiki/Bind-Object) = Bind.create([syntax](#syntax), [func](#function), [[repeatable]](#repeatable-optional), [[disabled]](#disabled-optional))
+**Basic**  
+Bind.create([syntax](#syntax), [func](#function))  
 
-#### `syntax`
+**Advanced**  
+local [bind](https://github.com/Silverfeelin/Starbound-Keybinds/wiki/Bind-Object) = Bind.create([syntax](#syntax), [func](#function), [repeatable](#repeatable-optional), [disabled](#disabled-optional))
+
+---
+
+### `syntax`
 Default syntax for one option: `key=value`.
 
 * Options are separated by a space.  
@@ -24,7 +30,7 @@ Default syntax for one option: `key=value`.
 
 [View all supported options.](https://github.com/Silverfeelin/Starbound-Keybinds/wiki/Options)
 
-#### `func`
+### `func`
 
 When all options match, this function will fire. The first argument to this function is the [bind object](https://github.com/Silverfeelin/Starbound-Keybinds/wiki/Bind-Object).
 
@@ -38,8 +44,8 @@ Bind.create("up down", function(bind)
 end)
 ```
 
-#### `repeatable` (optional)
+### `repeatable` <sup>(optional)<sup>
 This value indicates whether the keybind should activate only once (`false`), or every game tick as long as the current game input matches the arguments of the keybind (`true`). Defaults to `false`.
 
-#### `disabled` (optional)
+### `disabled` <sup>(optional)<sup>
 If `true`, the created bind can not activate until `bind:rebind()` is called.
