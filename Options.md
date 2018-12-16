@@ -1,3 +1,5 @@
+> Documentation written for Keybinds version: [v1.3.4](https://github.com/Silverfeelin/Starbound-Keybinds/releases)
+
 The below list of options can be used when creating binds. See [[Usage]].
 
 > The descriptions are based on the default keyboard configuration of the game.
